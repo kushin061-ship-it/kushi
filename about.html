@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | BOCYI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-hero { height: 80vh; position: relative; display: flex; align-items: center; justify-content: center; }
+        .about-hero img { position: absolute; width:100%; height:100%; object-fit:cover; z-index:1; filter:brightness(0.3); }
+        .about-hero-text { position:relative; z-index:2; text-align:center; max-width: 800px; padding: 0 5%; }
+        .about-hero-text h1 { font-size: clamp(3rem, 6vw, 5rem); color: var(--color-accent); margin-bottom: 2rem; }
+        .about-hero-text p { font-size: 1.2rem; line-height: 1.8; font-style: italic; }
+        
+        .manifesto { padding: 8rem 5%; max-width: 900px; margin: 0 auto; text-align: center; }
+        .manifesto p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem; color: #ccc; }
+    </style>
+</head>
+<body>
+    <nav class="navbar unscrolled" id="navbar">
+        <div class="nav-left">
+            <button class="hamburger-menu" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+            <ul class="nav-links desktop-only">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="branding.html">Branding</a></li>
+            </ul>
+        </div>
+        <div class="nav-brand"><a href="index.html">BOCYI</a></div>
+        <div class="nav-right">
+            <a href="search.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></a>
+            <a href="account.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></a>
+            <a href="cart.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></a>
+        </div>
+    </nav>
+
+    <div class="about-hero">
+        <img src="assets/story_bg.png" alt="BOCYI Heritage">
+        <div class="about-hero-text">
+            <h1>Heritage</h1>
+            <p>"Crafted for the modern visionary. BOCYI redefines the boundaries between quiet minimalism and unyielding power."</p>
+        </div>
+    </div>
+
+    <div class="manifesto">
+        <h2>The Manifesto</h2>
+        <p>Founded in 2026, BOCYI emerged from a desire to strip away the excess of modern luxury, leaving behind only what is essential: immaculate tailoring, premium fabrics, and architectural silhouettes.</p>
+        <p>Every piece is a testament to uncompromised craftsmanship. We do not design for the season; we construct for a lifetime. Our muted palette serves as a canvas—a quiet foundation for the individual to express their ambition.</p>
+        <img src="assets/trousers.png" alt="Detail" style="margin: 4rem auto 0; max-width: 400px; aspect-ratio: 3/4; object-fit: cover;">
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand"><h2>BOCYI</h2><p>&copy; 2026 BOCYI. All rights reserved.</p></div>
+            <div class="footer-links"><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Terms</a><a href="#">Privacy</a></div>
+            <div class="footer-socials"><a href="#">IG</a><a href="#">X</a><a href="#">PT</a></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

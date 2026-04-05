@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | BOCYI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header { padding: 10rem 5% 4rem; text-align: center; }
+        .page-header h1 { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1rem; }
+        .page-header p { color: var(--color-text-muted); letter-spacing: 0.1em; text-transform: uppercase; }
+        .filter-bar { display: flex; justify-content: center; gap: 2rem; margin-bottom: 4rem; flex-wrap: wrap; }
+        .filter-btn { background: none; border: none; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.1em; cursor: pointer; transition: var(--transition-fast); }
+        .filter-btn:hover, .filter-btn.active { color: var(--color-accent); border-bottom: 1px solid var(--color-accent); }
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-left">
+            <button class="hamburger-menu" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            </button>
+            <ul class="nav-links desktop-only">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="branding.html">Branding</a></li>
+            </ul>
+        </div>
+        <div class="nav-brand"><a href="index.html">BOCYI</a></div>
+        <div class="nav-right">
+            <a href="search.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></a>
+            <a href="account.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></a>
+            <a href="cart.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></a>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>All Products</h1>
+        <p>The Complete Collection</p>
+    </div>
+
+    <div class="container">
+        <div class="filter-bar">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Outerwear</button>
+            <button class="filter-btn">Blazers</button>
+            <button class="filter-btn">Trousers</button>
+        </div>
+
+        <div class="grid-layout" style="margin-bottom: 8rem;">
+            <!-- Reusing Assets -->
+            <div class="product-card">
+                <div class="img-wrapper"><img src="assets/coat.png" alt="Merino Long Coat"></div>
+                <div class="product-info"><h3>Merino Long Coat</h3><p class="price">$2,400</p></div>
+            </div>
+            <div class="product-card">
+                <div class="img-wrapper"><img src="assets/blazer.png" alt="Onyx Tailored Blazer"></div>
+                <div class="product-info"><h3>Onyx Tailored Blazer</h3><p class="price">$1,250</p></div>
+            </div>
+            <div class="product-card">
+                <div class="img-wrapper"><img src="assets/trousers.png" alt="Structured Wide-Leg Trousers"></div>
+                <div class="product-info"><h3>Structured Trousers</h3><p class="price">$850</p></div>
+            </div>
+            <div class="product-card">
+                <div class="img-wrapper"><img src="assets/blazer.png" alt="Monolith Blazer"></div>
+                <div class="product-info"><h3>Monolith Blazer</h3><p class="price">$1,350</p></div>
+            </div>
+            <div class="product-card">
+                <div class="img-wrapper"><img src="assets/coat.png" alt="Signature Trench"></div>
+                <div class="product-info"><h3>Signature Trench</h3><p class="price">$2,100</p></div>
+            </div>
+            <div class="product-card">
+                <div class="img-wrapper"><img src="assets/trousers.png" alt="Essential Wool Slack"></div>
+                <div class="product-info"><h3>Essential Wool Slack</h3><p class="price">$750</p></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand"><h2>BOCYI</h2><p>&copy; 2026 BOCYI. All rights reserved.</p></div>
+            <div class="footer-links"><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Terms</a><a href="#">Privacy</a></div>
+            <div class="footer-socials"><a href="#">IG</a><a href="#">X</a><a href="#">PT</a></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

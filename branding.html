@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branding | BOCYI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .brand-page { padding: 10rem 5% 6rem; max-width: 1000px; margin: 0 auto; }
+        .brand-section { margin-bottom: 6rem; }
+        .brand-section h2 { border-bottom: 1px solid var(--color-border); padding-bottom: 1rem; margin-bottom: 3rem; }
+        .color-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+        .color-swatch { height: 150px; display: flex; align-items: flex-end; padding: 1rem; border: 1px solid rgba(255,255,255,0.1); font-family: var(--font-body); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; }
+        .typ-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+        .typ-sample h3 { margin-bottom: 1rem; font-family: var(--font-body); color: var(--color-text-muted); }
+        .typ-large { font-size: 4rem; line-height: 1.1; margin-bottom: 1rem; }
+        @media(max-width:768px) { .color-grid{grid-template-columns:repeat(2,1fr);} .typ-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-left">
+            <button class="hamburger-menu" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+            <ul class="nav-links desktop-only">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="branding.html">Branding</a></li>
+            </ul>
+        </div>
+        <div class="nav-brand"><a href="index.html">BOCYI</a></div>
+        <div class="nav-right">
+            <a href="search.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></a>
+            <a href="account.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></a>
+            <a href="cart.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></a>
+        </div>
+    </nav>
+
+    <div class="brand-page">
+        <div style="text-align: center; margin-bottom: 6rem;">
+            <h1 style="font-size: clamp(3rem, 6vw, 5rem); letter-spacing: 0.3em;">BOCYI</h1>
+            <p style="color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.2em;">Brand Guidelines</p>
+        </div>
+
+        <div class="brand-section">
+            <h2>Color Palette</h2>
+            <div class="color-grid">
+                <div class="color-swatch" style="background:#030303;"><span style="color:#fff">Onyx #030303</span></div>
+                <div class="color-swatch" style="background:#333333;"><span style="color:#fff">Charcoal #333333</span></div>
+                <div class="color-swatch" style="background:#cfa872;"><span style="color:#000">Taupe Gold #CFA872</span></div>
+                <div class="color-swatch" style="background:#f4f4f4;"><span style="color:#000">Stark White #F4F4F4</span></div>
+            </div>
+        </div>
+
+        <div class="brand-section">
+            <h2>Typography</h2>
+            <div class="typ-grid">
+                <div class="typ-sample">
+                    <h3>Primary - Cinzel</h3>
+                    <div class="typ-large" style="font-family: 'Cinzel', serif;">Aa</div>
+                    <p style="font-family: 'Cinzel', serif; font-size: 1.5rem; margin-bottom: 1rem;">ELEVATE THE STANDARD</p>
+                    <p style="color: var(--color-text-muted);">Used for all Headings, Logos, and Primary Navigation. Reflects architectural structure and quiet luxury.</p>
+                </div>
+                <div class="typ-sample">
+                    <h3>Secondary - Inter</h3>
+                    <div class="typ-large" style="font-family: 'Inter', sans-serif;">Aa</div>
+                    <p style="font-family: 'Inter', sans-serif; font-size: 1.2rem; margin-bottom: 1rem;">Uncompromising modern tailoring.</p>
+                    <p style="color: var(--color-text-muted);">Used for Body text, UI elements, and subtitles. Clean, highly legible, and unpretentious.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand"><h2>BOCYI</h2><p>&copy; 2026 BOCYI. All rights reserved.</p></div>
+            <div class="footer-links"><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Terms</a><a href="#">Privacy</a></div>
+            <div class="footer-socials"><a href="#">IG</a><a href="#">X</a><a href="#">PT</a></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
